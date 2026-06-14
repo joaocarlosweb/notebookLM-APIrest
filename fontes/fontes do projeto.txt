@@ -1,0 +1,42 @@
+Esse repositório é um estudo do notebookLM onde deixarei registrado em arquivos .md
+
+As fontes:
+https://github.com/microsoft/api-guidelines
+
+https://learn.microsoft.com/en-us/rest/api/gettingstarted
+https://www.openapis.org/
+
+https://learn.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger
+
+https://learn.microsoft.com/en-sg/azure/architecture/best-practices/api-design
+ 
+https://developer.microsoft.com/en-us/graph/rest-api
+
+https://swagger.io/docs/
+
+https://martinfowler.com/
+
+https://auth0.com/docs/api
+
+https://developers.redhat.com/api-catalog/api/sources
+
+https://learning.postman.com/docs/getting-started/overview/
+
+VIDEOS DE YOUTUBE: Traversy Media
+https://www.youtube.com/watch?v=Q-BpqyOT3a8
+
+https://www.youtube.com/watch?v=8TMQcRcBnW8
+
+https://www.youtube.com/watch?v=iYM2zFP3Zn0
+
+https://www.youtube.com/watch?v=6LyagkoRWYA
+
+VIDEOS DE YOUTUBE: FREE CODE CAMP
+https://www.youtube.com/watch?v=C842vFY5kRo
+
+ARQUIVO DO FASTAPI PARA QUEM DESENVOLVE EM PYTHON:
+https://fastapi.tiangolo.com/
+
+
+
+
